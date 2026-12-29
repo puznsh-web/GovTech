@@ -1,0 +1,2237 @@
+{
+ "district": "Chitwan",
+ "read_on": "2026-12-28",
+ "municipalities": {
+  "Bharatpur": {
+   "office": {
+    "name_en": "Bharatpur",
+    "name_ne": "भरतपुर महानगरपालिका",
+    "kind": "Metropolitan city",
+    "address": "नगर कार्यपालिकाको कार्यालय, भरतपुर, चितवन, बागमती प्रदेश, नेपाल",
+    "phones": "०५६-५१०१६७; 056-525879",
+    "email": "info@bharatpurmun.gov.np",
+    "website": "https://bharatpur.gov.np/",
+    "facebook": "https://www.facebook.com/Bharatpurmetro/",
+    "wards": "",
+    "population": "",
+    "male": "",
+    "female": "",
+    "households": "",
+    "area_sq_km": "",
+    "read_on": "2026-12-28",
+    "note": "The office's site is now bharatpur.gov.np; the older address did not open. 056-525879 comes from the official list, not the office's own site.",
+    "sources": "https://bharatpur.gov.np/ https://ocmcm.bagamati.gov.np/pages/local-level-details/"
+   },
+   "people": [
+    {
+     "local_level": "Bharatpur",
+     "name_ne": "चित्रसेन अधिकारी",
+     "post_ne": "कार्यवाहक नगर प्रमुख",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "",
+     "phone": "9855050962",
+     "email": "",
+     "source": "https://bharatpur.gov.np/"
+    },
+    {
+     "local_level": "Bharatpur",
+     "name_ne": "मेनका पण्डित",
+     "post_ne": "सूचना अधिकारी",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "",
+     "phone": "9855092201",
+     "email": "info@bharatpurmun.gov.np",
+     "source": "https://bharatpur.gov.np/"
+    },
+    {
+     "local_level": "Bharatpur",
+     "name_ne": "राजन सापकोटा",
+     "post_ne": "गुनासो सुन्ने अधिकारी",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "",
+     "phone": "9845088325",
+     "email": "gunaso@bharatpurmun.gov.np",
+     "source": "https://bharatpur.gov.np/"
+    },
+    {
+     "local_level": "Bharatpur",
+     "name_ne": "बीरेन्द्रदेव भारती",
+     "post_ne": "प्रमुख प्रशासकीय अधिकृत",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "",
+     "phone": "",
+     "email": "info@bharatpurmun.gov.np",
+     "source": "https://bharatpur.gov.np/"
+    }
+   ]
+  },
+  "Ichchhakamana": {
+   "office": {
+    "name_en": "Ichchhakamana",
+    "name_ne": "इच्छाकामना गाउँपालिका",
+    "kind": "Rural municipality",
+    "address": "कुरिनटार, चितवन",
+    "phones": "056-410111; 056-410122",
+    "email": "info@ichchhakamanamun.gov.np",
+    "website": "https://ichchhakamanamun.gov.np/",
+    "facebook": "https://www.facebook.com/ichchhakamanarm",
+    "wards": "7",
+    "population": "27643",
+    "male": "14007",
+    "female": "13636",
+    "households": "",
+    "area_sq_km": "166.67",
+    "read_on": "2026-12-28",
+    "note": "",
+    "sources": "https://ichchhakamanamun.gov.np/ https://ichchhakamanamun.gov.np/list-all-ward"
+   },
+   "people": [
+    {
+     "local_level": "Ichchhakamana",
+     "name_ne": "दान बहादुर गुरुङ",
+     "post_ne": "अध्यक्ष",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "",
+     "phone": "9855026964",
+     "email": "danbdr09@gmail.com",
+     "source": "https://ichchhakamanamun.gov.np/"
+    },
+    {
+     "local_level": "Ichchhakamana",
+     "name_ne": "माया सिलवाल",
+     "post_ne": "उपाध्यक्ष",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "",
+     "phone": "9845620220",
+     "email": "silwalmaya827@gmail.com",
+     "source": "https://ichchhakamanamun.gov.np/"
+    },
+    {
+     "local_level": "Ichchhakamana",
+     "name_ne": "सन्त बहादुर मगर",
+     "post_ne": "वडा अध्यक्ष",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "1",
+     "phone": "9845773178",
+     "email": "ward1ichchhakamana@gmail.com",
+     "source": "https://ichchhakamanamun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ichchhakamana",
+     "name_ne": "पञ्च बहादुर प्रजा",
+     "post_ne": "वडा अध्यक्ष",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "2",
+     "phone": "9865077095",
+     "email": "ward2ichchhakamana@gmail.com",
+     "source": "https://ichchhakamanamun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ichchhakamana",
+     "name_ne": "नर बहादुर नेपाल",
+     "post_ne": "वडा अध्यक्ष",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "3",
+     "phone": "9855058604",
+     "email": "ichchhakamanaruralmun3@gmail.com",
+     "source": "https://ichchhakamanamun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ichchhakamana",
+     "name_ne": "रूद्र प्रसाद उप्रेती",
+     "post_ne": "वडा अध्यक्ष",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "4",
+     "phone": "9845243245",
+     "email": "ward4ichchhakamana@gmail.com",
+     "source": "https://ichchhakamanamun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ichchhakamana",
+     "name_ne": "तेज बहादुर शेरचन",
+     "post_ne": "वडा अध्यक्ष",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "5",
+     "phone": "9855050913",
+     "email": "ichchhakamanaruralmun5@gmail.com",
+     "source": "https://ichchhakamanamun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ichchhakamana",
+     "name_ne": "लक्ष्मण प्रजा",
+     "post_ne": "वडा अध्यक्ष",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "6",
+     "phone": "9855046869",
+     "email": "ichchhakamana6@gmail.com",
+     "source": "https://ichchhakamanamun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ichchhakamana",
+     "name_ne": "बम बहादुर थापा",
+     "post_ne": "वडा अध्यक्ष",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "7",
+     "phone": "9855042670",
+     "email": "ichchhakamanaward7@gmail.com",
+     "source": "https://ichchhakamanamun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ichchhakamana",
+     "name_ne": "बासु पण्डित",
+     "post_ne": "सूचना अधिकारी",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "",
+     "phone": "9841002186",
+     "email": "ichchha.suchanadhikari@gmail.com",
+     "source": "https://ichchhakamanamun.gov.np/"
+    },
+    {
+     "local_level": "Ichchhakamana",
+     "name_ne": "लोक राज खत्री",
+     "post_ne": "प्रमुख प्रशासकीय अधिकृत",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "",
+     "phone": "9855050999",
+     "email": "",
+     "source": "https://ichchhakamanamun.gov.np/"
+    }
+   ],
+   "ward_offices": [
+    {
+     "local_level": "Ichchhakamana",
+     "ward": "1",
+     "address": "हात्तीबाङ्ग, चितवन",
+     "email": "ward1ichchhakamana@gmail.com",
+     "source": "https://ichchhakamanamun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ichchhakamana",
+     "ward": "2",
+     "address": "हपनी काउले, चितवन",
+     "email": "ward2ichchhakamana@gmail.com",
+     "source": "https://ichchhakamanamun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ichchhakamana",
+     "ward": "3",
+     "address": "चुम्लिङ्गटार, चितवन",
+     "email": "ichchhakamanaruralmun3@gmail.com",
+     "source": "https://ichchhakamanamun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ichchhakamana",
+     "ward": "4",
+     "address": "कुरिनटार, चितवन",
+     "email": "ward4ichchhakamana@gmail.com",
+     "source": "https://ichchhakamanamun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ichchhakamana",
+     "ward": "5",
+     "address": "मुग्लिङ्ग बजार, चितवन",
+     "email": "ichchhakamanaruralmun5@gmail.com",
+     "source": "https://ichchhakamanamun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ichchhakamana",
+     "ward": "6",
+     "address": "जलविरे, चितवन",
+     "email": "ichchhakamana6@gmail.com",
+     "source": "https://ichchhakamanamun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ichchhakamana",
+     "ward": "7",
+     "address": "सिमलढाप, चितवन",
+     "email": "ichchhakamanaward7@gmail.com",
+     "source": "https://ichchhakamanamun.gov.np/list-all-ward"
+    }
+   ]
+  },
+  "Kalika": {
+   "office": {
+    "name_en": "Kalika",
+    "name_ne": "कालिका नगरपालिका",
+    "kind": "Municipality",
+    "address": "रेडक्रसग्राम, चितवन, बागमती प्रदेश, नेपाल",
+    "phones": "056413136; 056413127",
+    "email": "info@kalikamunchitwan.gov.np; kalikanagarpalika@gmail.com",
+    "website": "https://kalikamunchitwan.gov.np/",
+    "facebook": "https://www.facebook.com/kalika.municipality.1",
+    "wards": "11",
+    "population": "52164",
+    "male": "25491",
+    "female": "26673",
+    "households": "12258",
+    "area_sq_km": "149.08",
+    "read_on": "2026-12-28",
+    "note": "",
+    "sources": "https://kalikamunchitwan.gov.np/ https://kalikamunchitwan.gov.np/contact-us/ https://kalikamunchitwan.gov.np/list-all-ward"
+   },
+   "people": [
+    {
+     "local_level": "Kalika",
+     "name_ne": "विनोद रेग्मी",
+     "post_ne": "नगर प्रमुख",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "",
+     "phone": "9855058914",
+     "email": "binodregmi62@gmail.com",
+     "source": "https://kalikamunchitwan.gov.np/"
+    },
+    {
+     "local_level": "Kalika",
+     "name_ne": "बिमला तमाङ्ग",
+     "post_ne": "नगर उपप्रमुख",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "",
+     "phone": "9855022057",
+     "email": "tamangbimala38@gmail.com",
+     "source": "https://kalikamunchitwan.gov.np/"
+    },
+    {
+     "local_level": "Kalika",
+     "name_ne": "लक्ष्मण पौडेल",
+     "post_ne": "नगर प्रवक्ता",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "",
+     "phone": "9855082660",
+     "email": "",
+     "source": "https://kalikamunchitwan.gov.np/"
+    },
+    {
+     "local_level": "Kalika",
+     "name_ne": "ई. राजेश कोईराला",
+     "post_ne": "सूचना/गुनासो सुन्ने अधिकारी",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "",
+     "phone": "9855061775",
+     "email": "arkoirala@gmail.com",
+     "source": "https://kalikamunchitwan.gov.np/"
+    },
+    {
+     "local_level": "Kalika",
+     "name_ne": "किरण थापा",
+     "post_ne": "प्रमुख प्रशासकीय अधिकृत",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "",
+     "phone": "9855019111",
+     "email": "kiran.thapa@nepal.gov.np",
+     "source": "https://kalikamunchitwan.gov.np/"
+    }
+   ]
+  },
+  "Khairahani": {
+   "office": {
+    "name_en": "Khairahani",
+    "name_ne": "खैरहनी नगरपालिका",
+    "kind": "Municipality",
+    "address": "खैरहनी, चितवन, बागमती प्रदेश, नेपाल",
+    "phones": "056-582006; वारूण यन्त्र (दामकल): 9855082650",
+    "email": "info@khairahanimun.gov.np; ito.khairahanimun@gmail.com",
+    "website": "https://khairahanimun.gov.np/",
+    "facebook": "https://www.facebook.com/khairahanimun",
+    "wards": "13",
+    "population": "67385",
+    "male": "32331",
+    "female": "35053",
+    "households": "16395",
+    "area_sq_km": "85.57",
+    "read_on": "2026-12-28",
+    "note": "",
+    "sources": "https://khairahanimun.gov.np/ https://khairahanimun.gov.np/contact-us/ https://khairahanimun.gov.np/our-team/ https://khairahanimun.gov.np/list-all-ward/ https://khairahanikrishi.gov.np/contact-us"
+   },
+   "people": [
+    {
+     "local_level": "Khairahani",
+     "name_ne": "शशि कुमार खनिया",
+     "post_ne": "नगर प्रमुख",
+     "post_en": "Mayor",
+     "what_the_post_does": "Heads the municipality",
+     "ward": "",
+     "phone": "9851165401",
+     "email": "sashikumar5401@gmail.com",
+     "source": "https://khairahanimun.gov.np/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "कविता उप्रेती",
+     "post_ne": "नगर उप-प्रमुख",
+     "post_en": "Deputy mayor",
+     "what_the_post_does": "Leads the judicial committee and stands in for the mayor",
+     "ward": "",
+     "phone": "9855062218",
+     "email": "kabitauprety95@gmail.com",
+     "source": "https://khairahanimun.gov.np/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "नवराज भुसाल",
+     "post_ne": "वडा अध्यक्ष",
+     "post_en": "Ward chairperson",
+     "what_the_post_does": "Heads the ward",
+     "ward": "1",
+     "phone": "9845332787",
+     "email": "Khairahaniward1@gmail.com",
+     "source": "https://khairahanimun.gov.np/list-all-ward/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "रोहिणी प्रसाद उप्रेती",
+     "post_ne": "वडा अध्यक्ष",
+     "post_en": "Ward chairperson",
+     "what_the_post_does": "Heads the ward",
+     "ward": "2",
+     "phone": "",
+     "email": "Khairahaniward2@gmail.com",
+     "source": "https://khairahanimun.gov.np/list-all-ward/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "पूर्ण बहादुर गुरुङ",
+     "post_ne": "वडा अध्यक्ष",
+     "post_en": "Ward chairperson",
+     "what_the_post_does": "Heads the ward",
+     "ward": "3",
+     "phone": "",
+     "email": "khairahani3@gmail.com",
+     "source": "https://khairahanimun.gov.np/list-all-ward/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "वेद बहादुर अधिकारी",
+     "post_ne": "वडा अध्यक्ष",
+     "post_en": "Ward chairperson",
+     "what_the_post_does": "Heads the ward",
+     "ward": "4",
+     "phone": "9845051595",
+     "email": "Khairahaniward4@gmail.com",
+     "source": "https://khairahanimun.gov.np/list-all-ward/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "छत्रनाथ सुवेदी",
+     "post_ne": "वडा अध्यक्ष",
+     "post_en": "Ward chairperson",
+     "what_the_post_does": "Heads the ward",
+     "ward": "5",
+     "phone": "9845067982",
+     "email": "Khairahaniward05@gmail.com",
+     "source": "https://khairahanimun.gov.np/list-all-ward/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "कमल प्रसाद न्यौपाने",
+     "post_ne": "वडा अध्यक्ष",
+     "post_en": "Ward chairperson",
+     "what_the_post_does": "Heads the ward",
+     "ward": "6",
+     "phone": "9845089208",
+     "email": "Khairahaniward6@gmail.com",
+     "source": "https://khairahanimun.gov.np/list-all-ward/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "मनेजर महतो",
+     "post_ne": "वडा अध्यक्ष",
+     "post_en": "Ward chairperson",
+     "what_the_post_does": "Heads the ward",
+     "ward": "7",
+     "phone": "9855050317",
+     "email": "Khairahaniward7@gmail.com",
+     "source": "https://khairahanimun.gov.np/list-all-ward/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "शंकर कंडेल",
+     "post_ne": "वडा अध्यक्ष",
+     "post_en": "Ward chairperson",
+     "what_the_post_does": "Heads the ward",
+     "ward": "8",
+     "phone": "9845138623",
+     "email": "Khairahaniward08@gmail.com",
+     "source": "https://khairahanimun.gov.np/list-all-ward/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "बन्धु राम महतो",
+     "post_ne": "वडा अध्यक्ष",
+     "post_en": "Ward chairperson",
+     "what_the_post_does": "Heads the ward",
+     "ward": "9",
+     "phone": "9855051349",
+     "email": "Khairahaniward9@gmail.com",
+     "source": "https://khairahanimun.gov.np/list-all-ward/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "चन्द्र बिक्रम चौधरी",
+     "post_ne": "वडा अध्यक्ष",
+     "post_en": "Ward chairperson",
+     "what_the_post_does": "Heads the ward",
+     "ward": "10",
+     "phone": "9855065342",
+     "email": "Khairahaniward10@gmail.com",
+     "source": "https://khairahanimun.gov.np/list-all-ward/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "दिपेन्द्र कुमार दराई",
+     "post_ne": "वडा अध्यक्ष",
+     "post_en": "Ward chairperson",
+     "what_the_post_does": "Heads the ward",
+     "ward": "11",
+     "phone": "9845142558",
+     "email": "Khairahaniward11@gmail.com",
+     "source": "https://khairahanimun.gov.np/list-all-ward/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "केदारनाथ पन्त",
+     "post_ne": "वडा अध्यक्ष",
+     "post_en": "Ward chairperson",
+     "what_the_post_does": "Heads the ward",
+     "ward": "12",
+     "phone": "9855066783",
+     "email": "Khairahaniward12@gmail.com",
+     "source": "https://khairahanimun.gov.np/list-all-ward/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "कुल प्रसाद भुसाल",
+     "post_ne": "वडा अध्यक्ष",
+     "post_en": "Ward chairperson",
+     "what_the_post_does": "Heads the ward",
+     "ward": "13",
+     "phone": "9855058294",
+     "email": "Khairahaniward13@gmail.com",
+     "source": "https://khairahanimun.gov.np/list-all-ward/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "सुशीला अधिकारी",
+     "post_ne": "प्रमुख प्रशासकीय अधिकृत",
+     "post_en": "Chief administrative officer",
+     "what_the_post_does": "Runs the municipality's staff and daily administration",
+     "ward": "",
+     "phone": "9855015111",
+     "email": "caokhairahani@gmail.com",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "गोपाल तिवारी",
+     "post_ne": "लेखा अधिकृत",
+     "post_en": "Accounts officer",
+     "what_the_post_does": "Municipal accounts and payments",
+     "ward": "",
+     "phone": "9841893111",
+     "email": "khairahanai2071@gmail.com",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "भोजराज खनाल",
+     "post_ne": "जनस्वास्थ्य अधिकृत",
+     "post_en": "Public health officer",
+     "what_the_post_does": "Public health services",
+     "ward": "",
+     "phone": "9855066619",
+     "email": "health.khairahani@gmail.com",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "सन्दिप ओझा",
+     "post_ne": "इन्जिनियर",
+     "post_en": "Engineer",
+     "what_the_post_does": "Roads, buildings and construction projects",
+     "ward": "",
+     "phone": "9845655696",
+     "email": "sandipojha6858@gmail.com",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "शिव प्रसाद पौडेल",
+     "post_ne": "प्रशासकीय अधिकृत (सातौँ)",
+     "post_en": "Administrative officer (level 7)",
+     "what_the_post_does": "Office administration",
+     "ward": "",
+     "phone": "",
+     "email": "visitshiva2020@gmail.com",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "सुमन सिलवल",
+     "post_ne": "शिक्षा अधिकृत",
+     "post_en": "Education officer",
+     "what_the_post_does": "Schools and education",
+     "ward": "",
+     "phone": "9855053316",
+     "email": "edu.khairahani@gmail.com",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "शिव प्रसाद शर्मा",
+     "post_ne": "इन्जिनियर",
+     "post_en": "Engineer",
+     "what_the_post_does": "Roads, buildings and construction projects",
+     "ward": "",
+     "phone": "9855046195",
+     "email": "cbasharma7@gmail.com",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "आशिष पौडेल",
+     "post_ne": "इन्जिनियर",
+     "post_en": "Engineer",
+     "what_the_post_does": "Roads, buildings and construction projects",
+     "ward": "",
+     "phone": "9843262099",
+     "email": "poudelaashish123@gmail.com",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "सार्थक घिमिरे",
+     "post_ne": "प्रशासकीय अधिकृत (सातौँ)",
+     "post_en": "Administrative officer (level 7)",
+     "what_the_post_does": "Office administration",
+     "ward": "",
+     "phone": "9842568170",
+     "email": "yojana.khairahani@gmail.com",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "सुरक्षा कट्टेल",
+     "post_ne": "पशु विकास अधिकृत",
+     "post_en": "Livestock development officer",
+     "what_the_post_does": "Livestock services for farmers",
+     "ward": "",
+     "phone": "9843873882",
+     "email": "khairahanipashushakha22@gmail.com",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "सिर्जना श्रेष्ठ",
+     "post_ne": "कृषि अधिकृत",
+     "post_en": "Agriculture officer",
+     "what_the_post_does": "Agriculture services for farmers",
+     "ward": "",
+     "phone": "9845811361",
+     "email": "agriculturesection.khairahani@gmail.com",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "सुजन लौडारी",
+     "post_ne": "सूचना प्रविधि अधिकृत",
+     "post_en": "IT officer",
+     "what_the_post_does": "Website and computer systems",
+     "ward": "",
+     "phone": "",
+     "email": "ito.khairahanimun@gmail.com",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "दामोदर अधिकारी",
+     "post_ne": "सूचना/गुनासो सुन्ने अधिकारी, प्रशासकीय अधिकृत (छैटौँ)",
+     "post_en": "Information and complaints officer",
+     "what_the_post_does": "Information requests and complaints from the public",
+     "ward": "",
+     "phone": "9845050671",
+     "email": "info@khairahanimun.gov.np",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "कृष्ण कुमारी गुरुङ",
+     "post_ne": "महिला विकास अधिकृत",
+     "post_en": "Women development officer",
+     "what_the_post_does": "Programmes for women",
+     "ward": "",
+     "phone": "9845053103",
+     "email": "kkgurung72@gmail.com",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "बिनिता पौड्याल",
+     "post_ne": "अस्पताल नर्सिंङ्ग निरीक्षक",
+     "post_en": "Hospital nursing inspector",
+     "what_the_post_does": "Nursing services",
+     "ward": "",
+     "phone": "9869407200",
+     "email": "health.khairahani@gmail.com",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "रमेश अधिकारी",
+     "post_ne": "सि.अ.हे.व. अधिकृत",
+     "post_en": "Senior auxiliary health worker officer",
+     "what_the_post_does": "Health services",
+     "ward": "",
+     "phone": "9845321453",
+     "email": "health.khairahani@gmail.com",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "टेक बहादुर ओली",
+     "post_ne": "सहायक पशु विकास अधिकृत",
+     "post_en": "Assistant livestock development officer",
+     "what_the_post_does": "Livestock services for farmers",
+     "ward": "",
+     "phone": "",
+     "email": "khairahanipashushakha22@gmail.com",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "नविन अधिकारी",
+     "post_ne": "जनस्वास्थ्य निरीक्षक",
+     "post_en": "Public health inspector",
+     "what_the_post_does": "Public health services",
+     "ward": "",
+     "phone": "9845543900",
+     "email": "health.khairahani@gmail.com",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "तिर्थराज खनाल",
+     "post_ne": "अधिकृत छैटौँ",
+     "post_en": "Officer (level 6)",
+     "what_the_post_does": "",
+     "ward": "",
+     "phone": "9848814328",
+     "email": "mrsahittya@gmail.com",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "विवेक भण्डारी",
+     "post_ne": "सहायक कम्प्युटर अधिकृत",
+     "post_en": "Assistant computer officer",
+     "what_the_post_does": "Computer systems",
+     "ward": "",
+     "phone": "9845441073",
+     "email": "bhandaribbek@gmail.com",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "रमेश पौडेल",
+     "post_ne": "रोजगार संयोजक",
+     "post_en": "Employment coordinator",
+     "what_the_post_does": "Employment programmes",
+     "ward": "",
+     "phone": "9845218040",
+     "email": "khairahanirojagar@gmail.com",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "निशान अर्याल",
+     "post_ne": "पशु चिकित्सक",
+     "post_en": "Veterinarian",
+     "what_the_post_does": "Animal health",
+     "ward": "",
+     "phone": "9867953452",
+     "email": "khairahanipashushakha22@gmail.com",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "योगेस चापागाईं",
+     "post_ne": "इन्जिनियर छैटौँ",
+     "post_en": "Engineer (level 6)",
+     "what_the_post_does": "Roads, buildings and construction projects",
+     "ward": "",
+     "phone": "9861313465",
+     "email": "floyd.yogesh@gmail.com",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "ध्रुव आचार्य",
+     "post_ne": "प्रविधिक सहायक",
+     "post_en": "Technical assistant",
+     "what_the_post_does": "Technical support",
+     "ward": "",
+     "phone": "9841814421",
+     "email": "",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "तेज विक्रम वली",
+     "post_ne": "प्रविधिक सहायक",
+     "post_en": "Technical assistant",
+     "what_the_post_does": "Technical support",
+     "ward": "",
+     "phone": "",
+     "email": "",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "कर्ण बहादुर थापा",
+     "post_ne": "सव इन्जिनियर",
+     "post_en": "Sub-engineer",
+     "what_the_post_does": "Field work on construction projects",
+     "ward": "",
+     "phone": "",
+     "email": "",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "लक्ष्मी घिमिरे",
+     "post_ne": "लेखापाल",
+     "post_en": "Accountant",
+     "what_the_post_does": "Accounts",
+     "ward": "",
+     "phone": "",
+     "email": "",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "होम नाथ पहाडी",
+     "post_ne": "सहायक पाँचौं",
+     "post_en": "Assistant (level 5)",
+     "what_the_post_does": "",
+     "ward": "",
+     "phone": "",
+     "email": "",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "नित्या दहाल",
+     "post_ne": "प्रविधिक सहायक",
+     "post_en": "Technical assistant",
+     "what_the_post_does": "Technical support",
+     "ward": "",
+     "phone": "",
+     "email": "",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "राकेश कुमार शाह",
+     "post_ne": "प्रविधिक सहायक",
+     "post_en": "Technical assistant",
+     "what_the_post_does": "Technical support",
+     "ward": "",
+     "phone": "",
+     "email": "",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "मनोज सुवेदी",
+     "post_ne": "लेखापाल",
+     "post_en": "Accountant",
+     "what_the_post_does": "Accounts",
+     "ward": "",
+     "phone": "",
+     "email": "",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "निर्चना चापागाई",
+     "post_ne": "प्रविधिक सहायक",
+     "post_en": "Technical assistant",
+     "what_the_post_does": "Technical support",
+     "ward": "",
+     "phone": "",
+     "email": "",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "सुजिता पौडेल",
+     "post_ne": "सव इन्जिनियर",
+     "post_en": "Sub-engineer",
+     "what_the_post_does": "Field work on construction projects",
+     "ward": "",
+     "phone": "",
+     "email": "",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "पप्पु कमार शाह",
+     "post_ne": "सव इन्जिनियर",
+     "post_en": "Sub-engineer",
+     "what_the_post_does": "Field work on construction projects",
+     "ward": "",
+     "phone": "",
+     "email": "",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "विशाल बेल्वासे",
+     "post_ne": "आ.ले.प पाँचौं",
+     "post_en": "Internal audit (level 5)",
+     "what_the_post_does": "Internal audit",
+     "ward": "",
+     "phone": "",
+     "email": "",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "सन्देश श्रेष्ठ",
+     "post_ne": "प्रविधिक सहायक",
+     "post_en": "Technical assistant",
+     "what_the_post_does": "Technical support",
+     "ward": "",
+     "phone": "",
+     "email": "",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "सुस्मिता ढकाल",
+     "post_ne": "सव इन्जिनियर",
+     "post_en": "Sub-engineer",
+     "what_the_post_does": "Field work on construction projects",
+     "ward": "",
+     "phone": "",
+     "email": "",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "यमुना सापकोटा",
+     "post_ne": "प्रविधिक सहायक",
+     "post_en": "Technical assistant",
+     "what_the_post_does": "Technical support",
+     "ward": "",
+     "phone": "",
+     "email": "",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "केशव चालिसे",
+     "post_ne": "सव इन्जिनियर",
+     "post_en": "Sub-engineer",
+     "what_the_post_does": "Field work on construction projects",
+     "ward": "",
+     "phone": "",
+     "email": "",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "विपिन ढकाल",
+     "post_ne": "सव इन्जिनियर",
+     "post_en": "Sub-engineer",
+     "what_the_post_does": "Field work on construction projects",
+     "ward": "",
+     "phone": "",
+     "email": "",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "सुजन नेपाल",
+     "post_ne": "सव इन्जिनियर",
+     "post_en": "Sub-engineer",
+     "what_the_post_does": "Field work on construction projects",
+     "ward": "",
+     "phone": "",
+     "email": "",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "अम्बिका कार्की खनाल",
+     "post_ne": "प्रविधिक सहायक",
+     "post_en": "Technical assistant",
+     "what_the_post_does": "Technical support",
+     "ward": "",
+     "phone": "",
+     "email": "",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "रंजित रिमाल",
+     "post_ne": "सव इन्जिनियर",
+     "post_en": "Sub-engineer",
+     "what_the_post_does": "Field work on construction projects",
+     "ward": "",
+     "phone": "",
+     "email": "",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "सभ्यता आचार्य",
+     "post_ne": "सव इन्जिनियर",
+     "post_en": "Sub-engineer",
+     "what_the_post_does": "Field work on construction projects",
+     "ward": "",
+     "phone": "",
+     "email": "",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "प्रेम बहादुर सिलवल",
+     "post_ne": "कम्प्युटर अपरेटर",
+     "post_en": "Computer operator",
+     "what_the_post_does": "Data entry and computer work",
+     "ward": "",
+     "phone": "",
+     "email": "",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "सन्दिप थापा मगर",
+     "post_ne": "सर्भेक्षक",
+     "post_en": "Surveyor",
+     "what_the_post_does": "Land and site surveys",
+     "ward": "",
+     "phone": "",
+     "email": "",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "सुमा चौधरी",
+     "post_ne": "एम.आई.एस. अपरेटर",
+     "post_en": "MIS operator",
+     "what_the_post_does": "Records in the information system",
+     "ward": "",
+     "phone": "",
+     "email": "",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "मिलन दराई",
+     "post_ne": "सव इन्जिनियर",
+     "post_en": "Sub-engineer",
+     "what_the_post_does": "Field work on construction projects",
+     "ward": "",
+     "phone": "",
+     "email": "",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "शान्ति कुमारी दहाल",
+     "post_ne": "वरिष्ठ उद्यम विकास सहजकर्ता",
+     "post_en": "Senior enterprise development facilitator",
+     "what_the_post_does": "Support for small businesses",
+     "ward": "",
+     "phone": "",
+     "email": "",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "संजय कुमार चौधरी",
+     "post_ne": "कानुनी सहजकर्ता",
+     "post_en": "Legal facilitator",
+     "what_the_post_does": "Legal help",
+     "ward": "",
+     "phone": "",
+     "email": "",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "सलिम मिया",
+     "post_ne": "प्रविधिक सहायक",
+     "post_en": "Technical assistant",
+     "what_the_post_does": "Technical support",
+     "ward": "",
+     "phone": "",
+     "email": "",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    },
+    {
+     "local_level": "Khairahani",
+     "name_ne": "एलिना भुजेल",
+     "post_ne": "अ. सव इन्जिनियर",
+     "post_en": "Assistant sub-engineer",
+     "what_the_post_does": "Field work on construction projects",
+     "ward": "",
+     "phone": "",
+     "email": "",
+     "source": "https://khairahanimun.gov.np/our-team/"
+    }
+   ],
+   "ward_offices": [
+    {
+     "local_level": "Khairahani",
+     "ward": "1",
+     "address": "तरकारी चोक, खैरहनी",
+     "email": "Khairahaniward1@gmail.com",
+     "source": "https://khairahanimun.gov.np/list-all-ward/"
+    },
+    {
+     "local_level": "Khairahani",
+     "ward": "2",
+     "address": "चैनपुर",
+     "email": "Khairahaniward2@gmail.com",
+     "source": "https://khairahanimun.gov.np/list-all-ward/"
+    },
+    {
+     "local_level": "Khairahani",
+     "ward": "3",
+     "address": "गोठश्वर",
+     "email": "khairahani3@gmail.com",
+     "source": "https://khairahanimun.gov.np/list-all-ward/"
+    },
+    {
+     "local_level": "Khairahani",
+     "ward": "4",
+     "address": "गणेश चोक, चैनपुर",
+     "email": "Khairahaniward4@gmail.com",
+     "source": "https://khairahanimun.gov.np/list-all-ward/"
+    },
+    {
+     "local_level": "Khairahani",
+     "ward": "5",
+     "address": "खैरहनी चोक",
+     "email": "Khairahaniward05@gmail.com",
+     "source": "https://khairahanimun.gov.np/list-all-ward/"
+    },
+    {
+     "local_level": "Khairahani",
+     "ward": "6",
+     "address": "खैरहनी",
+     "email": "Khairahaniward6@gmail.com",
+     "source": "https://khairahanimun.gov.np/list-all-ward/"
+    },
+    {
+     "local_level": "Khairahani",
+     "ward": "7",
+     "address": "खैरहनी, चितवन",
+     "email": "Khairahaniward7@gmail.com",
+     "source": "https://khairahanimun.gov.np/list-all-ward/"
+    },
+    {
+     "local_level": "Khairahani",
+     "ward": "8",
+     "address": "खैरहनी, रेडक्रस भवन पछाडी",
+     "email": "Khairahaniward08@gmail.com",
+     "source": "https://khairahanimun.gov.np/list-all-ward/"
+    },
+    {
+     "local_level": "Khairahani",
+     "ward": "9",
+     "address": "सिमलटाडी, खैरहनी",
+     "email": "Khairahaniward9@gmail.com",
+     "source": "https://khairahanimun.gov.np/list-all-ward/"
+    },
+    {
+     "local_level": "Khairahani",
+     "ward": "10",
+     "address": "कठार, खैरहनी",
+     "email": "Khairahaniward10@gmail.com",
+     "source": "https://khairahanimun.gov.np/list-all-ward/"
+    },
+    {
+     "local_level": "Khairahani",
+     "ward": "11",
+     "address": "सुन्डी, खैरहनी",
+     "email": "Khairahaniward11@gmail.com",
+     "source": "https://khairahanimun.gov.np/list-all-ward/"
+    },
+    {
+     "local_level": "Khairahani",
+     "ward": "12",
+     "address": "सिसहानी, खैरहनी",
+     "email": "Khairahaniward12@gmail.com",
+     "source": "https://khairahanimun.gov.np/list-all-ward/"
+    },
+    {
+     "local_level": "Khairahani",
+     "ward": "13",
+     "address": "गवै, खैरहनी",
+     "email": "Khairahaniward13@gmail.com",
+     "source": "https://khairahanimun.gov.np/list-all-ward/"
+    }
+   ],
+   "schools_and_colleges": [
+    {
+     "type": "community",
+     "name_ne": "खैरहनी मा.वि.",
+     "name_en": "Khairahani School",
+     "name_en_source": "local contributor",
+     "level": "1-12",
+     "ward": "6",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "community",
+     "name_ne": "कठार मा.वि.",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-12",
+     "ward": "10",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "community",
+     "name_ne": "कपिया मा.वि.",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-12",
+     "ward": "12",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "community",
+     "name_ne": "जनजीवन मा.वि.",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-12",
+     "ward": "2",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "community",
+     "name_ne": "मा.वि. गवै",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-12",
+     "ward": "13",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "community",
+     "name_ne": "कंकाली मा.वि.",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-10",
+     "ward": "1",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "community",
+     "name_ne": "जनएकता आ.वि.",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-8",
+     "ward": "4",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "community",
+     "name_ne": "दिव्यज्योति आ.वि.",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-8",
+     "ward": "13",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "community",
+     "name_ne": "धर्मेश्वर आ.वि.",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-8",
+     "ward": "13",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "community",
+     "name_ne": "रा.आ.वि. बरघौली",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-8",
+     "ward": "9",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "community",
+     "name_ne": "आ.वि. पिडहनी",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-8",
+     "ward": "11",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "community",
+     "name_ne": "रा.आ.वि. गोठेश्वर",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-8",
+     "ward": "3",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "community",
+     "name_ne": "आ.वि. मगनी",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-8",
+     "ward": "8",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "community",
+     "name_ne": "आ.वि. जनकपुर",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-5",
+     "ward": "12",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "community",
+     "name_ne": "आ.वि. सुल्ताना",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-5",
+     "ward": "7",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "community",
+     "name_ne": "आ.वि. बैरहनी",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-5",
+     "ward": "9",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "community",
+     "name_ne": "आ.वि. सलौली",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-5",
+     "ward": "5",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "community",
+     "name_ne": "रा.आ.वि. शान्तिबजार",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-5",
+     "ward": "10",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "community",
+     "name_ne": "आ.वि. खरखुट्टे",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-5",
+     "ward": "11",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "community",
+     "name_ne": "चण्डी आ.वि.",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-5",
+     "ward": "3",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "community",
+     "name_ne": "रा.आ.वि. पटिहानी",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-5",
+     "ward": "2",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "community",
+     "name_ne": "आ.वि. मझुई",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-5",
+     "ward": "7",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "community",
+     "name_ne": "आ.वि. कुनाघारी",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-5",
+     "ward": "4",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "community",
+     "name_ne": "रा.आ.वि. बडगाउँ",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-5",
+     "ward": "10",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "community",
+     "name_ne": "रा.आ.वि. टुङ्गारा",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-5",
+     "ward": "3",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "community",
+     "name_ne": "रा.आ.वि. जीवनपुर",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-3",
+     "ward": "10",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "community",
+     "name_ne": "श्रीकृष्ण आ.वि. सिसहनी",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-3",
+     "ward": "12",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "private",
+     "name_ne": "डेजी इ.बो.सेकेण्डरी स्कूल",
+     "name_en": "Daisy",
+     "name_en_source": "local contributor",
+     "level": "1-12",
+     "ward": "8",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "private",
+     "name_ne": "ग्लो साइन एकेडेमी मा.वि.",
+     "name_en": "Glowshine",
+     "name_en_source": "local contributor",
+     "level": "1-12",
+     "ward": "8",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "private",
+     "name_ne": "सैनिक आवासीय महाविद्यालय",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "6-12",
+     "ward": "3",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "private",
+     "name_ne": "नेपाल आदर्श शिक्षा सदन",
+     "name_en": "Nepal Adarsha",
+     "name_en_source": "local contributor",
+     "level": "1-10",
+     "ward": "6",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "private",
+     "name_ne": "इन्टरनेशनल इ. मोडल स्कूल",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-10",
+     "ward": "6",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "private",
+     "name_ne": "मेरीगोल्ड इ.बो. स्कूल",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-10",
+     "ward": "1",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "private",
+     "name_ne": "मोर्डन इ.बो. स्कूल",
+     "name_en": "Modern English Boarding School",
+     "name_en_source": "local contributor",
+     "level": "1-10",
+     "ward": "6",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "private",
+     "name_ne": "ओसियन एकेडेमी",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-10",
+     "ward": "6",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "private",
+     "name_ne": "मदरल्याण्ड एकेडेमी",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-10",
+     "ward": "8",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "private",
+     "name_ne": "नेशनल आ.मा.वि.",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-10",
+     "ward": "8",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "private",
+     "name_ne": "ज्ञानसुधा इ.स्कूल",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-10",
+     "ward": "8",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "private",
+     "name_ne": "लिटिल हेभन इ.बो.स्कूल",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-10",
+     "ward": "2",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "private",
+     "name_ne": "नवोदय स्कूल",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "3-10",
+     "ward": "1",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "private",
+     "name_ne": "होलीगार्डेन इ.मोडेल स्कूल",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-8",
+     "ward": "10",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "private",
+     "name_ne": "कम्यूनिटी इ. बो. स्कूल",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-8",
+     "ward": "3",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "private",
+     "name_ne": "दीपज्योती इ.बो.स्कूल",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-7",
+     "ward": "4",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "private",
+     "name_ne": "चितवन आइरिस इ.स्कूल",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-7",
+     "ward": "12",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "private",
+     "name_ne": "लोटस इ. स्कूल",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-5",
+     "ward": "6",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "private",
+     "name_ne": "अन्तोदय जनजाती आ.वि.",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-5",
+     "ward": "9",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "private",
+     "name_ne": "सृजनशिल शिक्षा निकेतन",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-5",
+     "ward": "10",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "private",
+     "name_ne": "कुमरोज एकेडेमी",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "1-5",
+     "ward": "12",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "college",
+     "name_ne": "भुवानी शंकर कलेज",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "स्नातकोत्तर",
+     "ward": "6",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "college",
+     "name_ne": "इन्टरनेशनल क्याम्पस",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "स्नातक",
+     "ward": "8",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "college",
+     "name_ne": "सुनगाभा कलेज",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "स्नातक",
+     "ward": "8",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    },
+    {
+     "type": "college",
+     "name_ne": "रामपुर क्याम्पस",
+     "name_en": "",
+     "name_en_source": "",
+     "level": "स्नातक",
+     "ward": "6",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)"
+    }
+   ],
+   "health": [
+    {
+     "name_ne": "आधारभूत स्वास्थ्य सेवा केन्द्र वडा नं १",
+     "ward": "1",
+     "source": "https://khairahanimun.gov.np/pages/description-of-health-institutions/"
+    },
+    {
+     "name_ne": "चैनपुर स्वास्थ्य चौकी",
+     "ward": "",
+     "source": "https://khairahanimun.gov.np/pages/description-of-health-institutions/"
+    },
+    {
+     "name_ne": "आधारभूत स्वास्थ्य सेवा केन्द्र वडा नं ३",
+     "ward": "3",
+     "source": "https://khairahanimun.gov.np/pages/description-of-health-institutions/"
+    },
+    {
+     "name_ne": "आधारभूत स्वास्थ्य सेवा केन्द्र वडा नं ४",
+     "ward": "4",
+     "source": "https://khairahanimun.gov.np/pages/description-of-health-institutions/"
+    },
+    {
+     "name_ne": "आधारभूत स्वास्थ्य सेवा केन्द्र वडा नं ५",
+     "ward": "5",
+     "source": "https://khairahanimun.gov.np/pages/description-of-health-institutions/"
+    },
+    {
+     "name_ne": "खैरहनी नगर अस्पताल",
+     "ward": "",
+     "source": "https://khairahanimun.gov.np/pages/description-of-health-institutions/"
+    },
+    {
+     "name_ne": "आधारभूत स्वास्थ्य सेवा केन्द्र वडा नं ७",
+     "ward": "7",
+     "source": "https://khairahanimun.gov.np/pages/description-of-health-institutions/"
+    },
+    {
+     "name_ne": "आधारभूत स्वास्थ्य सेवा केन्द्र वडा नं ८",
+     "ward": "8",
+     "source": "https://khairahanimun.gov.np/pages/description-of-health-institutions/"
+    },
+    {
+     "name_ne": "आधारभूत स्वास्थ्य सेवा केन्द्र वडा नं ९",
+     "ward": "9",
+     "source": "https://khairahanimun.gov.np/pages/description-of-health-institutions/"
+    },
+    {
+     "name_ne": "कठार स्वास्थय चौकी",
+     "ward": "",
+     "source": "https://khairahanimun.gov.np/pages/description-of-health-institutions/"
+    },
+    {
+     "name_ne": "आधारभूत स्वास्थ्य सेवा केन्द्र वडा नं ११",
+     "ward": "11",
+     "source": "https://khairahanimun.gov.np/pages/description-of-health-institutions/"
+    },
+    {
+     "name_ne": "कुमरोज स्वास्थय चौकी",
+     "ward": "",
+     "source": "https://khairahanimun.gov.np/pages/description-of-health-institutions/"
+    },
+    {
+     "name_ne": "आधारभूत स्वास्थ्य सेवा केन्द्र वडा नं १३",
+     "ward": "13",
+     "source": "https://khairahanimun.gov.np/pages/description-of-health-institutions/"
+    }
+   ],
+   "land_use": [
+    {
+     "type": "agriculture",
+     "name_ne": "कृषि क्षेत्र",
+     "percent": "68.8",
+     "sq_km_calculated": "58.87",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (printed page 1)"
+    },
+    {
+     "type": "forest",
+     "name_ne": "वन जंगल",
+     "percent": "9.8",
+     "sq_km_calculated": "8.39",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (printed page 1)"
+    },
+    {
+     "type": "shrub",
+     "name_ne": "झाडी क्षेत्र",
+     "percent": "7.4",
+     "sq_km_calculated": "6.33",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (printed page 1)"
+    },
+    {
+     "type": "grassland",
+     "name_ne": "घाँसे मैदान",
+     "percent": "1.0",
+     "sq_km_calculated": "0.86",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (printed page 1)"
+    },
+    {
+     "type": "water",
+     "name_ne": "पानीखोलाले ढाकेको क्षेत्र",
+     "percent": "2.4",
+     "sq_km_calculated": "2.05",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (printed page 1)"
+    },
+    {
+     "type": "rock_and_sand",
+     "name_ne": "ढुङ्गा तथा बालुवाले ढाकेको क्षेत्र",
+     "percent": "10.5",
+     "sq_km_calculated": "8.98",
+     "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (printed page 1)"
+    }
+   ],
+   "other_offices": [
+    {
+     "name_ne": "ईलाका प्रहरी कार्यालय, खैरहनी",
+     "address": "",
+     "phone": "056-582099; 9855066665",
+     "email": "",
+     "status": "read on the official list",
+     "source": "https://bagmati.nepalpolice.gov.np/contact/subordinates-office-contact-number/"
+    },
+    {
+     "name_ne": "प्रहरी चौकी, चैनपुर",
+     "address": "",
+     "phone": "9855015099",
+     "email": "",
+     "status": "read on the official list",
+     "source": "https://bagmati.nepalpolice.gov.np/contact/subordinates-office-contact-number/"
+    },
+    {
+     "name_ne": "वारूण यन्त्र (दामकल)",
+     "address": "",
+     "phone": "9855082650",
+     "email": "",
+     "status": "read on the official site",
+     "source": "https://khairahanimun.gov.np/contact-us/"
+    },
+    {
+     "name_ne": "मालपोत कार्यालय, खैरहनी",
+     "address": "",
+     "phone": "",
+     "email": "khairahani@dolma.gov.np",
+     "status": "needs confirming",
+     "source": "https://molcfaga.gov.np/pages/details-of-information-officers-and-grievance-hearing-department-of-land-management-and-archive-1192610533/"
+    },
+    {
+     "name_ne": "नापी कार्यालय, खैरहनी",
+     "address": "",
+     "phone": "",
+     "email": "khairahani@dos.gov.np",
+     "status": "needs confirming",
+     "source": "https://molcfaga.gov.np/pages/details-of-information-officers-and-grievance-hearing-survey-department-1192610532/"
+    },
+    {
+     "name_ne": "हुलाक कार्यालय, खैरहनी नगरपालिका, पर्सा",
+     "address": "खैरहनी न.पा.-८",
+     "phone": "056-494263",
+     "email": "postofficekhairahani.chitwan@gmail.com",
+     "status": "needs confirming",
+     "source": "https://chitwan.nepalpost.gov.np/pages/our-offices/"
+    },
+    {
+     "name_ne": "खैरहनी सव-डिभिजन वन कार्यालय, पर्सा",
+     "address": "",
+     "phone": "",
+     "email": "",
+     "status": "needs confirming",
+     "source": "https://dfochitwan.gov.np/about-us/%E0%A4%B8%E0%A4%B5-%E0%A4%A1%E0%A4%BF%E0%A4%AD%E0%A4%BF%E0%A4%9C%E0%A4%A8-%E0%A4%B5%E0%A4%A8-%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B2%E0%A4%AF/"
+    }
+   ]
+  },
+  "Madi": {
+   "office": {
+    "name_en": "Madi",
+    "name_ne": "माडी नगरपालिका",
+    "kind": "Municipality",
+    "address": "बसन्तपुर, चितवन",
+    "phones": "9855050306; 9855049306; 9855048306; 056-501041",
+    "email": "dms.maddimun@gmail.com",
+    "website": "https://madimunchitwan.gov.np/",
+    "facebook": "",
+    "wards": "9",
+    "population": "",
+    "male": "",
+    "female": "",
+    "households": "",
+    "area_sq_km": "",
+    "read_on": "2026-12-28",
+    "note": "056-501041 comes from the official list, not the office's own site.",
+    "sources": "https://madimunchitwan.gov.np/ https://madimunchitwan.gov.np/our-team/ https://madimunchitwan.gov.np/list-all-ward https://ocmcm.bagamati.gov.np/pages/local-level-details/"
+   }
+  },
+  "Rapti": {
+   "office": {
+    "name_en": "Rapti",
+    "name_ne": "राप्ती नगरपालिका",
+    "kind": "Municipality",
+    "address": "भण्डारा-०५, चितवन",
+    "phones": "056-550015",
+    "email": "rraptimunicipality42@gmail.com",
+    "website": "https://raptimun.gov.np/",
+    "facebook": "https://www.facebook.com/share/1EWhKA5r9w/",
+    "wards": "13",
+    "population": "",
+    "male": "",
+    "female": "",
+    "households": "",
+    "area_sq_km": "",
+    "read_on": "2026-12-28",
+    "note": "056-550015 comes from the official list, not the office's own site.",
+    "sources": "https://raptimun.gov.np/ https://raptimun.gov.np/contact-us/ https://raptimun.gov.np/our-team/ https://raptimun.gov.np/list-all-ward https://ocmcm.bagamati.gov.np/pages/local-level-details/"
+   }
+  },
+  "Ratnanagar": {
+   "office": {
+    "name_en": "Ratnanagar",
+    "name_ne": "रत्ननगर नगरपालिका",
+    "kind": "Municipality",
+    "address": "बकुलहर, चितवन, बागमती प्रदेश, नेपाल",
+    "phones": "056-560529",
+    "email": "ratna.municipal@gmail.com; info@ratnanagarmun.gov.np",
+    "website": "https://ratnanagarmun.gov.np/",
+    "facebook": "https://www.facebook.com/helloratnanagar",
+    "wards": "16",
+    "population": "",
+    "male": "",
+    "female": "",
+    "households": "",
+    "area_sq_km": "",
+    "read_on": "2026-12-28",
+    "note": "056-560529 comes from the official list, not the office's own site.",
+    "sources": "https://ratnanagarmun.gov.np/ https://ratnanagarmun.gov.np/contact-us/ https://ratnanagarmun.gov.np/list-all-ward https://ocmcm.bagamati.gov.np/pages/local-level-details/"
+   },
+   "people": [
+    {
+     "local_level": "Ratnanagar",
+     "name_ne": "प्रलाद सापकोटा",
+     "post_ne": "नगर प्रमुख",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "",
+     "phone": "9855062953",
+     "email": "pralhadsapkota1975@gmail.com",
+     "source": "https://ratnanagarmun.gov.np/"
+    },
+    {
+     "local_level": "Ratnanagar",
+     "name_ne": "यादव प्रसाद पाठक",
+     "post_ne": "नगर उप-प्रमुख",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "",
+     "phone": "9855066417",
+     "email": "yadavpathak22@gmail.com",
+     "source": "https://ratnanagarmun.gov.np/"
+    },
+    {
+     "local_level": "Ratnanagar",
+     "name_ne": "कुलप्रसाद सापकोटा",
+     "post_ne": "वडा अध्यक्ष",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "1",
+     "phone": "9845160283",
+     "email": "ratnanagarward1@gmail.com",
+     "source": "https://ratnanagarmun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ratnanagar",
+     "name_ne": "राजेन्द्र प्रसाद घिमिरे",
+     "post_ne": "वडा अध्यक्ष",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "2",
+     "phone": "9845056790",
+     "email": "ratnanagarward2@gmail.com",
+     "source": "https://ratnanagarmun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ratnanagar",
+     "name_ne": "सोहेन्द्र राज खरेल",
+     "post_ne": "वडा अध्यक्ष",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "3",
+     "phone": "9845109222",
+     "email": "ratnanagarward3office@gmail.com",
+     "source": "https://ratnanagarmun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ratnanagar",
+     "name_ne": "राम कुमार चौधरी",
+     "post_ne": "वडा अध्यक्ष",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "4",
+     "phone": "",
+     "email": "ratnanagarward4@gmail.com",
+     "source": "https://ratnanagarmun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ratnanagar",
+     "name_ne": "बालकृष्ण चापागाई",
+     "post_ne": "वडा अध्यक्ष",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "5",
+     "phone": "9855062673",
+     "email": "ratnanagarward5@gmail.com",
+     "source": "https://ratnanagarmun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ratnanagar",
+     "name_ne": "किरण महतो",
+     "post_ne": "वडा अध्यक्ष",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "6",
+     "phone": "9845044214",
+     "email": "ratnanagarward6@gmail.com",
+     "source": "https://ratnanagarmun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ratnanagar",
+     "name_ne": "सजना महतो",
+     "post_ne": "वडा अध्यक्ष",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "7",
+     "phone": "9845075096",
+     "email": "ratnanagarward7@gmail.com",
+     "source": "https://ratnanagarmun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ratnanagar",
+     "name_ne": "कृष्ण चौधरी",
+     "post_ne": "वडा अध्यक्ष",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "8",
+     "phone": "9845044483",
+     "email": "ratnanagarnagarpalikawardno8@gmail.com",
+     "source": "https://ratnanagarmun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ratnanagar",
+     "name_ne": "अनन्त अधिकारी",
+     "post_ne": "वडा अध्यक्ष",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "9",
+     "phone": "9845026451",
+     "email": "ratnanagarward9@gmail.com",
+     "source": "https://ratnanagarmun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ratnanagar",
+     "name_ne": "कलाधर पौडेल",
+     "post_ne": "वडा अध्यक्ष",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "10",
+     "phone": "9855061878",
+     "email": "ratnanagar10@gmail.com",
+     "source": "https://ratnanagarmun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ratnanagar",
+     "name_ne": "श्याम कुमार श्रेष्ठ",
+     "post_ne": "वडा अध्यक्ष",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "11",
+     "phone": "9855082066",
+     "email": "ratnanagarward11@gmail.com",
+     "source": "https://ratnanagarmun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ratnanagar",
+     "name_ne": "सुन्दरमणी सुवेदी",
+     "post_ne": "वडा अध्यक्ष",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "12",
+     "phone": "9855049694",
+     "email": "ratnanagarward12@gmail.com",
+     "source": "https://ratnanagarmun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ratnanagar",
+     "name_ne": "पोट बहादुर घिमिरे",
+     "post_ne": "वडा अध्यक्ष",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "13",
+     "phone": "9855066680",
+     "email": "ranapaward13@gmail.com",
+     "source": "https://ratnanagarmun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ratnanagar",
+     "name_ne": "होम नाथ रानाभाट",
+     "post_ne": "वडा अध्यक्ष",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "14",
+     "phone": "9855061851",
+     "email": "wardoffice14@gmail.com",
+     "source": "https://ratnanagarmun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ratnanagar",
+     "name_ne": "आशिक तमाङ्ग",
+     "post_ne": "वडा अध्यक्ष",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "15",
+     "phone": "9855066562",
+     "email": "ratnanagarward15@gmail.com",
+     "source": "https://ratnanagarmun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ratnanagar",
+     "name_ne": "हेम राज थापा",
+     "post_ne": "वडा अध्यक्ष",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "16",
+     "phone": "9855080373",
+     "email": "ratnanagarward16@gmail.com",
+     "source": "https://ratnanagarmun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ratnanagar",
+     "name_ne": "सविता अर्याल",
+     "post_ne": "सूचना अधिकारी",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "",
+     "phone": "9855092202",
+     "email": "sabitaaryal234@gmail.com",
+     "source": "https://ratnanagarmun.gov.np/"
+    },
+    {
+     "local_level": "Ratnanagar",
+     "name_ne": "टेकराज भट्टराई",
+     "post_ne": "प्रमुख प्रशासकीय अधिकृत",
+     "post_en": "",
+     "what_the_post_does": "",
+     "ward": "",
+     "phone": "9855014111",
+     "email": "",
+     "source": "https://ratnanagarmun.gov.np/"
+    }
+   ],
+   "ward_offices": [
+    {
+     "local_level": "Ratnanagar",
+     "ward": "1",
+     "address": "बकुलहर, चितवन",
+     "email": "ratnanagarward1@gmail.com",
+     "source": "https://ratnanagarmun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ratnanagar",
+     "ward": "2",
+     "address": "टाँडी",
+     "email": "ratnanagarward2@gmail.com",
+     "source": "https://ratnanagarmun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ratnanagar",
+     "ward": "3",
+     "address": "बेल्सी, चितवन",
+     "email": "ratnanagarward3office@gmail.com",
+     "source": "https://ratnanagarmun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ratnanagar",
+     "ward": "4",
+     "address": "भोकाहा",
+     "email": "ratnanagarward4@gmail.com",
+     "source": "https://ratnanagarmun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ratnanagar",
+     "ward": "5",
+     "address": "झुवानी",
+     "email": "ratnanagarward5@gmail.com",
+     "source": "https://ratnanagarmun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ratnanagar",
+     "ward": "6",
+     "address": "बछौली",
+     "email": "ratnanagarward6@gmail.com",
+     "source": "https://ratnanagarmun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ratnanagar",
+     "ward": "7",
+     "address": "चरा चोक, सौराहा",
+     "email": "ratnanagarward7@gmail.com",
+     "source": "https://ratnanagarmun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ratnanagar",
+     "ward": "8",
+     "address": "टार, मोहना",
+     "email": "ratnanagarnagarpalikawardno8@gmail.com",
+     "source": "https://ratnanagarmun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ratnanagar",
+     "ward": "9",
+     "address": "सिचाई गेट",
+     "email": "ratnanagarward9@gmail.com",
+     "source": "https://ratnanagarmun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ratnanagar",
+     "ward": "10",
+     "address": "सौराहा चोक",
+     "email": "ratnanagar10@gmail.com",
+     "source": "https://ratnanagarmun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ratnanagar",
+     "ward": "11",
+     "address": "",
+     "email": "ratnanagarward11@gmail.com",
+     "source": "https://ratnanagarmun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ratnanagar",
+     "ward": "12",
+     "address": "",
+     "email": "ratnanagarward12@gmail.com",
+     "source": "https://ratnanagarmun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ratnanagar",
+     "ward": "13",
+     "address": "",
+     "email": "ranapaward13@gmail.com",
+     "source": "https://ratnanagarmun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ratnanagar",
+     "ward": "14",
+     "address": "पिठुवा",
+     "email": "wardoffice14@gmail.com",
+     "source": "https://ratnanagarmun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ratnanagar",
+     "ward": "15",
+     "address": "माधवपुर",
+     "email": "ratnanagarward15@gmail.com",
+     "source": "https://ratnanagarmun.gov.np/list-all-ward"
+    },
+    {
+     "local_level": "Ratnanagar",
+     "ward": "16",
+     "address": "",
+     "email": "ratnanagarward16@gmail.com",
+     "source": "https://ratnanagarmun.gov.np/list-all-ward"
+    }
+   ]
+  }
+ }
+}

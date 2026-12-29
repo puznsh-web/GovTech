@@ -13,7 +13,7 @@ import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-PROFILE = os.path.join(HERE, "..", "data", "profiles", "khairahani.json")
+PROFILE = os.path.join(HERE, "..", "data", "profiles", "chitwan", "khairahani", "details-with-sources.json")
 SITE = "https://khairahanimun.gov.np"
 NEWS = "https://news.google.com/rss/search?" + urllib.parse.urlencode({"q": '"खैरहनी नगरपालिका" when:35d', "hl": "ne", "gl": "NP", "ceid": "NP:ne"})
 LEAD = re.compile("प्रमुख|मेयर|अधिकृत|निर्वाच|सरुवा|राजीनामा|निधन|कार्यवाहक")
