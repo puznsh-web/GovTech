@@ -1,0 +1,29 @@
+name: Check local level profiles
+# Compares the profile with the municipality's own site once a month and opens an issue when something changed.
+# It never edits data.
+on:
+  schedule:
+    - cron: "23 2 3 * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compare
+        id: compare
+        run: |
+          code=0
+          python3 directory/scripts/check_profile.py > report.md || code=$?
+          cat report.md >> "$GITHUB_STEP_SUMMARY"
+          test -s report.md
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+      - name: Open an issue
+        if: steps.compare.outputs.code != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue create --title "Khairahani profile needs a look ($(date +%Y-%m))" --body-file report.md
