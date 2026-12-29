@@ -6,7 +6,11 @@
  "population": {
   "total": 67385,
   "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/",
-  "year": "census 2078 BS"
+  "year": "census 2078 BS",
+  "male": 32331,
+  "female": 35053,
+  "households": 16395,
+  "note": "Male and female add up to 67,384, one less than the total the municipality gives."
  },
  "area_sq_km": 85.57,
  "office": {
@@ -371,5 +375,6 @@
    "listed_on": "https://dfochitwan.gov.np/about-us/%E0%A4%B8%E0%A4%B5-%E0%A4%A1%E0%A4%BF%E0%A4%AD%E0%A4%BF%E0%A4%9C%E0%A4%A8-%E0%A4%B5%E0%A4%A8-%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B2%E0%A4%AF/"
   }
  ],
- "other_offices_note": "These pages did not open on the read date. The office contacts come from a search engine's copy of the official pages and need confirming. Officers' names and mobiles are left out."
+ "other_offices_note": "These pages did not open on the read date. The office contacts come from a search engine's copy of the official pages and need confirming. Officers' names and mobiles are left out.",
+ "people_list": "khairahani-people.csv"
 }
